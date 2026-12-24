@@ -109,6 +109,10 @@ I work as a researcher at <a href="https://www.fleetai.com/about" target="_blank
     <p><a href="https://en.wikipedia.org/wiki/Tijuca_National_Park" target="_blank" style="text-decoration: none; color: cornflowerblue;">Rio de Janeiro </a>, <em> Tijuca National Park</em>.</p>
       <p><a href="https://en.wikipedia.org/wiki/Whistler_Blackcomb" target="_blank" style="text-decoration: none; color: cornflowerblue;">Vancouver </a>, <em> Whistler Blackcomb Ski Resort</em>.</p>
         <p><a href="https://www.coronado.ca.us/244/Coronado-Beach" target="_blank" style="text-decoration: none; color: cornflowerblue;">San Diego </a>, <em> Coronado Beach</em>.</p>
+        <p><a href="https://www.google.com/maps/place//data=!4m2!3m1!1s0x357ca58daad46ea9:0x4922f006043fcb1e?sa=X&ved=1t:8290&ictx=111" target="_blank" style="text-decoration: none; color: cornflowerblue;">Seoul </a>, <em> Jayeondo Sogeumppang</em>.</p>
+   <p><a href="https://shunkaen-bonsai.com" target="_blank" style="text-decoration: none; color: cornflowerblue;">Toyko </a>, <em> Shunkaen Bonsai Museum</em>.</p>
+        <p><a href="https://diggydooscoffee.square.site" target="_blank" style="text-decoration: none; color: cornflowerblue;">Sydney </a>, <em> Diggy Doo's Coffee</em>.</p>
+        <p><a href="https://www.proudmarycoffee.com.au/pages/aunty-pegs?srsltid=AY6E963BXkBA4o5q0HBMKY_BsPXljb62XNZ_wFKL4FRw1HgZsEztmPKA" target="_blank" style="text-decoration: none; color: cornflowerblue;">Melbourne </a>, <em> Aunty Peg's</em>.</p>
 
 <br>
 
